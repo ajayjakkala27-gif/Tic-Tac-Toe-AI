@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe - AI Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <h1>TIC <span>TAC</span> TOE</h1>
+            <p class="subtitle">Challenge the AI Agent</p>
+            <button id="themeToggle" class="theme-btn">
+    ☀️ Light Mode
+</button>
+        </header>
+
+        <!-- Difficulty -->
+        <div class="difficulty-section">
+            <label for="difficulty">Select AI Difficulty</label>
+            <select id="difficulty">
+                <option value="easy">Easy - Random AI</option>
+                <option value="medium">Medium - Strategic AI</option>
+                <option value="hard" selected>Hard - Minimax AI</option>
+            </select>
+        </div>
+
+        <!-- Players -->
+        <div class="game-info">
+
+            <div class="player active" id="playerX">
+                <span class="symbol">X</span>
+                <span>Human</span>
+            </div>
+
+            <div class="player" id="playerO">
+                <span class="symbol">O</span>
+                <span>AI Agent</span>
+            </div>
+
+        </div>
+
+        <!-- Status -->
+        <div class="status" id="status">
+            Your turn! Play X
+        </div>
+
+        <!-- Board -->
+        <div class="board" id="board">
+
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+
+        </div>
+
+        <!-- AI Explanation -->
+        <div class="ai-panel">
+            <div class="ai-panel-heading">
+                <span class="ai-icon">🤖</span>
+                <strong>AI Intelligence</strong>
+                <span id="aiIndicator" class="ai-indicator"></span>
+            </div>
+
+            <p id="aiExplanation">
+                I'm ready! Make your first move.
+            </p>
+        </div>
+
+        <!-- Scoreboard -->
+        <div class="scoreboard">
+
+            <div class="score">
+                <span>Your Wins</span>
+                <strong id="xScore">0</strong>
+            </div>
+
+            <div class="score">
+                <span>Draws</span>
+                <strong id="drawScore">0</strong>
+            </div>
+
+            <div class="score">
+                <span>AI Wins</span>
+                <strong id="oScore">0</strong>
+            </div>
+
+        </div>
+
+        <!-- Game Statistics -->
+        <section class="statistics">
+
+            <h2>Game Statistics</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span>Total Games</span>
+                    <strong id="totalGames">0</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span>Win Rate</span>
+                    <strong id="winRate">0%</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span>Draw Rate</span>
+                    <strong id="drawRate">0%</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Game History -->
+        <section class="history-section">
+
+            <div class="history-heading">
+                <h2>Recent Games</h2>
+                <span id="historyCount">0 games</span>
+            </div>
+
+            <ul id="gameHistory" class="history-list">
+                <li class="empty-history">
+                    No games played yet.
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- Buttons -->
+        <div class="buttons">
+
+            <button id="restartBtn" class="restart-btn">
+                Restart Game
+            </button>
+
+            <button id="resetScoreBtn" class="reset-btn">
+                Reset Scores & History
+            </button>
+
+        </div>
+
+        <footer>
+            <p>Human vs AI | Powered by Minimax Algorithm</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
